@@ -1,0 +1,6 @@
+name: Invalid select answer course
+description: Course with invalid select answer indices.
+lectures:
+  - id: lecture1
+    name: Lecture 1
+    description: Lecture with invalid questions.
